@@ -1,0 +1,44 @@
+# Expo
+.expo/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Node modules
+node_modules/
+
+# npm
+package-lock.json
+
+# MacOS
+.DS_Store
+
+# Xcode
+*.mode1v3
+*.mode2v3
+*.pbuser
+*.perspectivev3
+*.usercontent
+*.xccheckout
+*.moved-aside
+DerivedData
+*.hmap
+*.ipa
+*.xcuserstate
+
+# Android/IntelliJ
+build/
+.idea
+.gradle
+local.properties
+*.iml
+
+# TypeScript
+*.tsbuildinfo
+
+# Env
+.env
+.env.local
